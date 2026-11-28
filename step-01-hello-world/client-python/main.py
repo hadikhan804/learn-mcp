@@ -82,7 +82,7 @@ async def main():
         conversation = [
             {
                 "role": "user",
-                "content": "Use get_time to tell me the current time in Asia/Karachi.",
+                "content": "Use the greet tool to greet Hadi.",
             }
         ]
 
