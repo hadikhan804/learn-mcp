@@ -32,6 +32,8 @@ https://learn-mcp-step-01.hadikhan-ai.workers.dev/mcp
 - GPT successfully selected and called both tools.
 - Automated tests passed, including 20 concurrent calls.
 - TypeScript typecheck passed.
+- Claude successfully connected to the production MCP server.
+- Claude successfully discovered and executed both `greet` and `get_time`.
 
 ## Deployment
 https://learn-mcp-step-01.hadikhan-ai.workers.dev
